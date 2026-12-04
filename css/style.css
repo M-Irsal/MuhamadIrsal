@@ -70,6 +70,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: clip;
 }
 
 body {
@@ -82,6 +83,7 @@ body {
 }
 
 .container {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
@@ -221,6 +223,10 @@ a {
     border-radius: var(--border-radius);
 }
 
+body:not(.dark) .navbar {
+    border: 1px solid var(--border-color);
+}
+
 .nav-container {
     display: flex;
     justify-content: space-between;
@@ -358,6 +364,12 @@ a {
     margin-bottom: 2rem;
 }
 
+.hero-btns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
 .hero-badges {
     display: flex;
     flex-wrap: wrap;
@@ -473,7 +485,6 @@ a {
     grid-template-columns: 1fr 1fr;
     gap: 4rem;
     align-items: center;
-    margin-bottom: 10%;
 }
 
 .about-photo {
@@ -528,9 +539,9 @@ a {
 /* Skills Section */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 2rem;
-    margin-top: 3rem;
+    margin-top: 0;
 }
 
 .skill-category {
@@ -565,6 +576,12 @@ a {
     font-weight: 500;
 }
 
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
 .skill-bar {
     height: 8px;
     background: var(--bg-secondary);
@@ -587,14 +604,18 @@ a {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 2rem;
-    margin-top: 3rem;
-    margin-bottom: 3rem;
+    align-items: stretch;
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 .project-card {
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
+    min-width: 0;
     transform-style: preserve-3d;
     transition: opacity 0.45s ease, transform 0.45s ease; /* override var(--transition-smooth) untuk animasi */
     opacity: 1;
@@ -614,8 +635,10 @@ a {
 
 .project-image {
     width: 100%;
-    height: 200px;
+    aspect-ratio: 16 / 9;
+    height: auto;
     object-fit: cover;
+    display: block;
     transition: var(--transition-smooth);
 }
 
@@ -624,15 +647,23 @@ a {
 }
 
 .project-content {
-    padding: 1rem;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.project-desc {
+    flex: 1;
 }
 
 .project-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-top: 10%;
-    margin-bottom: 10%;
+    margin: 1rem 0;
 }
 
 .project-tag {
@@ -658,7 +689,7 @@ a {
     justify-content: center;
     align-items: center;
     gap: 28px;
-    margin-bottom: 48px;
+    margin-bottom: 2rem;
     flex-wrap: wrap;
 }
 
@@ -700,7 +731,6 @@ a {
     }
 }
 
-
 /* =========================================
    PROJECT SLIDER DESKTOP (3 PER SLIDE)
 ========================================= */
@@ -724,6 +754,7 @@ a {
 /* Track */
 .projects-slider-track {
     display: flex;
+    align-items: stretch;
     gap: 2rem; /* sama seperti grid asli */
     transition: transform 0.5s ease;
 }
@@ -771,13 +802,27 @@ a {
 
 /* Position with spacing from cards */
 .project-nav.prev {
-    left: -80px;  /* jarak dari kiri project */
+    left: max(0px, calc((100% - 1200px) / 2 - 20px));
 }
 
 .project-nav.next {
-    right: -80px; /* jarak dari kanan project */
+    right: max(0px, calc((100% - 1200px) / 2 - 20px));
 }
 
+@media (min-width: 769px) {
+    .projects-slider-wrapper {
+        width: calc(100% - 120px);
+        margin: 0 auto;
+    }
+
+    .project-nav.prev {
+        left: max(20px, calc((100% - 1200px) / 2 + 20px));
+    }
+
+    .project-nav.next {
+        right: max(20px, calc((100% - 1200px) / 2 + 20px));
+    }
+}
 
 
 /* ===============================
@@ -809,7 +854,7 @@ a {
 ================================ */
 .view-details-btn {
     display: inline-block;
-    margin-top: 15px;
+    margin-top: auto;
     padding: 8px 20px;
     font-size: 14px;
     font-weight: 500;
@@ -817,9 +862,7 @@ a {
     border-radius: 25px;
     text-decoration: none;
     transition: all 0.3s ease;
-    position: absolute;
-    bottom: 15px;
-    right: 15px;
+    align-self: flex-start;
     box-shadow: 1px 4px 12px rgba(0,0,0,0.15);
 }
 
@@ -833,7 +876,7 @@ a {
 .timeline {
     position: relative;
     max-width: 800px;
-    margin: 3rem auto 0;
+    margin: 0 auto;
 }
 
 .timeline::before {
@@ -848,8 +891,20 @@ a {
 
 .timeline-item {
     position: relative;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     width: 45%;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-card {
+    padding: 2rem;
+}
+
+.timeline-description {
+    margin-top: 1rem;
 }
 
 .timeline-item:nth-child(odd) {
@@ -887,12 +942,21 @@ a {
     font-size: 0.9rem;
 }
 
+#education .timeline-item {
+    left: 55%;
+}
+
+#education .timeline-dot {
+    left: -10px;
+    right: auto;
+}
+
 /* Contact Section */
 .contact-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
-    margin-top: 3rem;
+    margin-top: 0;
 }
 
 .contact-info {
@@ -1012,7 +1076,8 @@ a {
 /* Section Styling */
 .section-title {
     text-align: center;
-    margin-bottom: 3rem;
+    margin-top: 0;
+    margin-bottom: 2.5rem;
 }
 
 .section-subtitle {
@@ -1047,12 +1112,15 @@ a {
     top: 0;
     left: 0;
     width: 100%;
-    height: 75%;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100vh;
     background: var(--glass-bg);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     z-index: 999;
     padding: 100px 2rem 2rem;
+    overflow-y: auto;
     transform: translateX(-100%);
     transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     display: flex;
@@ -1069,6 +1137,7 @@ a {
     display: flex;
     flex-direction: column;
     gap: 1.6rem;
+    padding-top: 24px;
 }
 
 .mobile-nav-link {
@@ -1101,6 +1170,40 @@ a {
     .hero-container {
         grid-template-columns: 1fr;
         text-align: center;
+        align-items: center;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .hero-tagline {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-badges {
+        justify-content: center;
+    }
+
+    .hero-btns {
+        justify-content: center;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .nav-links,
+    .nav-tools {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
     }
     
     .about-grid {
@@ -1117,19 +1220,36 @@ a {
     }
 }
 
+@media (min-width: 1025px) {
+    .navbar {
+        width: calc(100% - 40px);
+        max-width: 1200px;
+        padding: 1rem 0.75rem;
+    }
+
+    .logo {
+        margin-left: 16px;
+    }
+
+    .nav-links {
+        gap: 0.75rem;
+        margin-right: 1rem;
+    }
+
+    .nav-link {
+        padding: 0.5rem 0.25rem;
+        white-space: nowrap;
+    }
+}
+
 @media (max-width: 768px) {
+    section {
+        padding: 80px 0;
+    }
+
     .navbar {
         top: 10px;
         padding: 1rem;
-    }
-    
-    .nav-links,
-    .nav-tools {
-        display: none;
-    }
-    
-    .mobile-menu-btn {
-        display: flex;
     }
     
     h1 {
@@ -1163,6 +1283,10 @@ a {
         width: calc(100% - 40px);
         left: 40px !important;
     }
+
+    #education .timeline-dot {
+        left: -30px;
+    }
     
     .timeline-dot {
         left: -30px !important;
@@ -1175,18 +1299,25 @@ a {
     }
 
     .project-card {
-        position: relative; /* tetap relative */
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start; /* default konten ke kiri */
-    }
-
-    .project-tags {
-        padding-bottom: 50px; /* beri jarak lebih kecil */
+        align-items: stretch;
     }
 }
 
 @media (max-width: 480px) {
+    .mobile-nav {
+        padding: 80px 1.25rem 1.5rem;
+    }
+
+    .mobile-nav-links {
+        gap: 1.2rem;
+    }
+
+    .mobile-nav-tools {
+        gap: 0.75rem;
+        margin-top: 1.25rem;
+        padding-top: 1.25rem;
+    }
+
     h1 {
         font-size: 2rem;
     }
@@ -1197,6 +1328,10 @@ a {
     
     section {
         padding: 60px 0;
+    }
+
+    .container {
+        padding: 0 16px;
     }
     
     .skills-grid,

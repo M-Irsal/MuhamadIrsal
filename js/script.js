@@ -122,6 +122,7 @@
                 'nav.skills': 'Keahlian',
                 'nav.projects': 'Proyek',
                 'nav.experience': 'Pengalaman',
+                'nav.education': 'Pendidikan',
                 'nav.contact': 'Kontak',
 
                 // Hero
@@ -183,20 +184,27 @@
                 'Sertification.filter.subtitle': 'Sertifikasi',
 
                 // Experience
-                'experience.title': 'Pengalaman & Pendidikan',
-                'experience.subtitle': 'Perjalanan saya melalui teknologi dan pendidikan',
-                'experience.e1.role': 'Mentor & Edukator IT',
-                'experience.e1.company': ' Magang Wowlab Jepang',
-                'experience.e1.date': '2025 - Sekarang',
-                'experience.e1.desc': 'Membimbing siswa Jepang dalam pengembangan karir IT dan keterampilan teknis.',
-                'experience.e2.role': 'Full Stack Developer',
-                'experience.e2.company': 'Freelance & Kontrak',
-                'experience.e2.date': '2023 - Sekarang',
-                'experience.e2.desc': 'Mengembangkan aplikasi web dan solusi digital untuk berbagai klien.',
-                'experience.e3.role': 'Sarjana Teknologi Informasi',
-                'experience.e3.company': 'Lulusan Universitas',
-                'experience.e3.date': '2021 - 2025',
-                'experience.e3.desc': 'Spesialisasi dalam teknologi web dan pengembangan perangkat lunak.',
+                'experience.title': 'Pengalaman',
+                'experience.subtitle': 'Perjalanan profesional saya',
+                'education.title': 'Pendidikan',
+                'education.subtitle': 'Latar belakang akademis saya',
+                'experience.e1.role': 'Insinyur Dukungan TI',
+                'experience.e1.company': 'PT. Visionet Data Internasional – Tangerang, Banten',
+                'experience.e1.date': 'Mei 2026 – Juli 2026',
+                'experience.e1.desc1': 'Bertanggung jawab memastikan kesiapan operasional perangkat Bank Mandiri Branch Delivery System (BDS) di lokasi cabang dengan memasang dan mengonfigurasi tablet, menyiapkan konektivitas printer dan PC berdasarkan alamat IP, serta mengoptimalkan PC bekas untuk mode kios. Hasilnya, proses antrean dan e-form di cabang berjalan otomatis dan lancar.',
+                'experience.e1.desc2': 'Menangani gangguan konektivitas jaringan LAN di lokasi cabang melalui pemecahan masalah langsung di lokasi dan berkoordinasi dengan tim IT Pusat mengenai kebutuhan pembukaan port untuk perangkat. Hasilnya, sistem cabang kembali beroperasi penuh tanpa gangguan lanjutan.',
+                'experience.e2.role': 'Mentor & Edukator IT',
+                'experience.e2.company': 'Magang Wowlab Jepang',
+                'experience.e2.date': '2025 - Sekarang',
+                'experience.e2.desc': 'Membimbing siswa Jepang dalam pengembangan karir IT dan keterampilan teknis.',
+                'experience.e3.role': 'Full Stack Developer',
+                'experience.e3.company': 'Freelance & Kontrak',
+                'experience.e3.date': '2023 - Sekarang',
+                'experience.e3.desc': 'Mengembangkan aplikasi web dan solusi digital untuk berbagai klien.',
+                'education.e1.role': 'Sarjana Teknologi Informasi',
+                'education.e1.company': 'Lulusan Universitas',
+                'education.e1.date': '2021 - 2025',
+                'education.e1.desc': 'Spesialisasi dalam teknologi web dan pengembangan perangkat lunak.',
 
                 // Contact
                 'contact.title': 'Hubungi Saya',
@@ -232,6 +240,7 @@
                 'nav.skills': 'Skills',
                 'nav.projects': 'Projects',
                 'nav.experience': 'Experience',
+                'nav.education': 'Education',
                 'nav.contact': 'Contact',
 
                 // Hero
@@ -293,20 +302,27 @@
                 'Sertification.filter.subtitle': 'Sertification',
 
                 // Experience
-                'experience.title': 'Experience & Education',
-                'experience.subtitle': 'My journey through technology and education',
-                'experience.e1.role': 'IT Mentor & Educator',
-                'experience.e1.company': 'Wowlab Japan Intership',
-                'experience.e1.date': '2025 - Present',
-                'experience.e1.desc': 'Guiding Japanese students in IT career development and technical skills.',
-                'experience.e2.role': 'Full Stack Developer',
-                'experience.e2.company': 'Freelance & Contract',
-                'experience.e2.date': '2023 - Present',
-                'experience.e2.desc': 'Developing web applications and digital solutions for various clients.',
-                'experience.e3.role': 'Bachelor\'s in Information Technology',
-                'experience.e3.company': 'University Graduate',
-                'experience.e3.date': '2021 - 2025',
-                'experience.e3.desc': 'Specialized in web technologies and software development.',
+                'experience.title': 'Experience',
+                'experience.subtitle': 'My professional journey',
+                'education.title': 'Education',
+                'education.subtitle': 'My academic background',
+                'experience.e1.role': 'IT Support Engineer',
+                'experience.e1.company': 'PT. Visionet Data Internasional – Tangerang, Banten',
+                'experience.e1.date': 'May 2026 – July 2026',
+                'experience.e1.desc1': 'Tasked with ensuring operational device readiness for Bank Mandiri Branch Delivery System (BDS) at branch locations, by installing and configuring tablets, setting up printer and PC connectivity based on IP addresses, and optimizing reused PCs for kiosk mode, resulting in fully automated and smooth queue management and e-form processes across the branch.',
+                'experience.e1.desc2': 'Addressed LAN network connectivity issues at branch sites, by performing on-site troubleshooting and coordinating with the Central IT team on port-opening requirements for devices, resulting in the branch\'s systems resuming full operation without further disruption.',
+                'experience.e2.role': 'IT Mentor & Educator',
+                'experience.e2.company': 'Wowlab Japan Internship',
+                'experience.e2.date': '2025 - Present',
+                'experience.e2.desc': 'Guiding Japanese students in IT career development and technical skills.',
+                'experience.e3.role': 'Full Stack Developer',
+                'experience.e3.company': 'Freelance & Contract',
+                'experience.e3.date': '2023 - Present',
+                'experience.e3.desc': 'Developing web applications and digital solutions for various clients.',
+                'education.e1.role': 'Bachelor\'s in Information Technology',
+                'education.e1.company': 'University Graduate',
+                'education.e1.date': '2021 - 2025',
+                'education.e1.desc': 'Specialized in web technologies and software development.',
 
                 // Contact
                 'contact.title': 'Get In Touch',
@@ -341,6 +357,7 @@
                 'nav.skills': 'スキル',
                 'nav.projects': 'プロジェクト',
                 'nav.experience': '経験',
+                'nav.education': '教育',
                 'nav.contact': '連絡先',
 
                 // Hero
@@ -402,20 +419,27 @@
                 'Sertification.filter.subtitle': '資格',
 
                 // Experience
-                'experience.title': '経験と教育',
-                'experience.subtitle': 'テクノロジーと教育の私の旅',
-                'experience.e1.role': 'ITメンター＆教育者',
-                'experience.e1.company': 'ワウラボ・ジャパンインターンシップ',
-                'experience.e1.date': '2025年 - 現在',
-                'experience.e1.desc': '日本の学生のITキャリア開発と技術スキルを指導。',
-                'experience.e2.role': 'フルスタック開発者',
-                'experience.e2.company': 'フリーランス＆契約',
-                'experience.e2.date': '2023年 - 現在',
-                'experience.e2.desc': 'さまざまなクライアント向けのウェブアプリケーションとデジタルソリューションの開発。',
-                'experience.e3.role': '情報技術学士',
-                'experience.e3.company': '大学卒業生',
-                'experience.e3.date': '2021年 - 2025年',
-                'experience.e3.desc': 'ウェブ技術とソフトウェア開発を専門。',
+                'experience.title': '職務経験',
+                'experience.subtitle': 'これまでの職務経歴',
+                'education.title': '学歴',
+                'education.subtitle': '学歴の詳細',
+                'experience.e1.role': 'ITサポートエンジニア',
+                'experience.e1.company': 'PT. Visionet Data Internasional – タンゲラン、バンテン州',
+                'experience.e1.date': '2026年5月 – 2026年7月',
+                'experience.e1.desc1': '支店のBank Mandiri Branch Delivery System（BDS）で機器をすぐに運用できる状態にする業務を担当しました。タブレットの設置・設定、IPアドレスに基づくプリンターとPCの接続設定、再利用PCのキオスクモード最適化を行い、支店全体の順番待ち管理と電子フォームの処理を自動化し、円滑に運用できるようにしました。',
+                'experience.e1.desc2': '支店現地でのトラブルシューティングを行い、機器に必要なポート開放について中央ITチームと調整し、LAN接続の問題に対応しました。その結果、追加の支障なく支店システムの全面的な運用が再開しました。',
+                'experience.e2.role': 'ITメンター＆教育者',
+                'experience.e2.company': 'ワウラボ・ジャパンインターンシップ',
+                'experience.e2.date': '2025年 - 現在',
+                'experience.e2.desc': '日本の学生のITキャリア開発と技術スキルを指導。',
+                'experience.e3.role': 'フルスタック開発者',
+                'experience.e3.company': 'フリーランス＆契約',
+                'experience.e3.date': '2023年 - 現在',
+                'experience.e3.desc': 'さまざまなクライアント向けのウェブアプリケーションとデジタルソリューションの開発。',
+                'education.e1.role': '情報技術学士',
+                'education.e1.company': '大学卒業生',
+                'education.e1.date': '2021年 - 2025年',
+                'education.e1.desc': 'ウェブ技術とソフトウェア開発を専門。',
                 'contact.connect': '私とつながる',
 
                 // Contact
@@ -612,6 +636,17 @@
         nextBtn.addEventListener('click', () => slide(1));
     }
 
+    function showSlide(slideIndex) {
+        const itemsPerSlide = 3;
+        const cardWidth = cards[0].offsetWidth;
+        const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+        const maxTranslate = Math.max(0, track.scrollWidth - wrapper.clientWidth);
+        const slideDistance = (cardWidth + gap) * itemsPerSlide;
+        const translateValue = Math.min(slideIndex * slideDistance, maxTranslate);
+
+        track.style.transform = `translateX(-${translateValue}px)`;
+    }
+
     function slide(direction) {
         const itemsPerSlide = 3;
         const totalSlides = Math.ceil(cards.length / itemsPerSlide);
@@ -625,18 +660,7 @@
         track.style.opacity = 0;
 
         setTimeout(() => {
-            const card = cards[0];
-            const style = window.getComputedStyle(track);
-            const gap = parseFloat(style.gap || 0);
-            const cardWidth = card.offsetWidth;
-
-            const slideDistance = (cardWidth + gap) * itemsPerSlide;
-            const maxTranslate = track.scrollWidth - wrapper.clientWidth;
-
-            let translateValue = currentSlide * slideDistance;
-            if (translateValue > maxTranslate) translateValue = maxTranslate;
-
-            track.style.transform = `translateX(-${translateValue}px)`;
+            showSlide(currentSlide);
 
             // Fade in track
             track.style.opacity = 1;
@@ -670,7 +694,7 @@ filterButtons.forEach(button => {
 
             if (filter === 'all' || category === filter) {
                 // Show with animation
-                card.style.display = 'block';
+                card.style.display = 'flex';
 
                 requestAnimationFrame(() => {
                     card.style.opacity = '0';
