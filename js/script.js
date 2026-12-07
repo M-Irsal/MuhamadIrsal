@@ -607,7 +607,7 @@
 
         track = document.createElement('div');
         track.className = 'projects-slider-track';
-        track.style.transition = `opacity ${fadeDuration}ms ease-in-out`; // fade track
+        track.style.transition = `transform 0.5s ease, opacity ${fadeDuration}ms ease-in-out`;
 
         cards.forEach(card => track.appendChild(card));
 
@@ -622,8 +622,12 @@
         prevBtn = document.createElement('button');
         nextBtn = document.createElement('button');
 
-        prevBtn.innerHTML = '‹';
-        nextBtn.innerHTML = '›';
+        prevBtn.type = 'button';
+        nextBtn.type = 'button';
+        prevBtn.setAttribute('aria-label', 'Previous projects');
+        nextBtn.setAttribute('aria-label', 'Next projects');
+        prevBtn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>';
+        nextBtn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>';
 
         prevBtn.className = 'project-nav prev';
         nextBtn.className = 'project-nav next';
@@ -638,6 +642,14 @@
 
     function showSlide(slideIndex) {
         const itemsPerSlide = 3;
+        const slideCards = cards.slice(slideIndex * itemsPerSlide, (slideIndex + 1) * itemsPerSlide);
+        const previousAlignItems = track.style.alignItems;
+        track.style.height = 'auto';
+        track.style.alignItems = 'flex-start';
+        const slideHeight = Math.max(...slideCards.map(card => card.getBoundingClientRect().height));
+        track.style.alignItems = previousAlignItems;
+        track.style.height = `${Math.ceil(slideHeight)}px`;
+
         const cardWidth = cards[0].offsetWidth;
         const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
         const maxTranslate = Math.max(0, track.scrollWidth - wrapper.clientWidth);
@@ -645,6 +657,8 @@
         const translateValue = Math.min(slideIndex * slideDistance, maxTranslate);
 
         track.style.transform = `translateX(-${translateValue}px)`;
+        prevBtn.disabled = slideIndex === 0;
+        nextBtn.disabled = slideIndex >= Math.ceil(cards.length / itemsPerSlide) - 1;
     }
 
     function slide(direction) {
@@ -668,6 +682,21 @@
     }
 
     initSlider();
+
+    if (track) {
+        const contentObserver = new MutationObserver(() => showSlide(currentSlide));
+        cards.forEach(card => contentObserver.observe(card, {
+            childList: true,
+            characterData: true,
+            subtree: true
+        }));
+
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => showSlide(currentSlide), 150);
+        });
+    }
 
 });
 
